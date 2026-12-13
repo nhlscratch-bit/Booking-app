@@ -1,0 +1,28 @@
+id,title,categories,description,collection,approved,shaded_image,stencil_image
+001,Trap Ship,Urban / Space,"Streetwear, space and ambition",signature,True,assets/001-shaded.png,assets/001-outline.png
+002,Moon Vault,Urban / Space,Ambition and cosmic adventure,signature,True,assets/002-shaded.png,assets/002-outline.png
+003,Come In Peace,Urban / Space,Streetwear with an extraterrestrial twist,signature,True,assets/003-shaded.webp,assets/003-outline.png
+004,Baltimore,Baltimore,"City pride, jewelry and street culture",signature,True,assets/004-shaded.png,assets/004-outline.webp
+005,Baltimore Cherub,Baltimore | Faith,City pride and angelic symbolism,signature,True,assets/005-shaded.webp,assets/005-outline.webp
+006,Love & War,Love / Couples,"Love, conflict and resilience",signature,True,assets/006-shaded.png,assets/006-outline.webp
+007,Valley of Death,Faith,"Faith, courage and protection",signature,True,assets/007-shaded.webp,assets/007-outline.png
+008,Toxic Kiss,Women / Glamour,Glamour meets horror,signature,True,assets/008-shaded.webp,assets/008-outline.webp
+009,410 — Battle of Baltimore,Baltimore,Baltimore pride and a boxing showdown,signature,True,assets/009-shaded.webp,assets/009-outline.webp
+010,The Bible,Faith,"Mercy, judgment and sacrifice",signature,True,assets/010-shaded.webp,assets/010-outline.webp
+011,Pretty Poison,Women / Glamour,Medusa-inspired beauty and danger,signature,True,assets/011-shaded.webp,assets/011-outline.webp
+012,Safari Empress,Women / Glamour,"Royalty, strength and the savanna",signature,True,assets/012-shaded.webp,assets/012-outline.webp
+013,"Different Team, Same Goal",Love / Couples,A matching couples tattoo inspired by basketball,signature,True,assets/013-shaded.webp,assets/013-outline.webp
+014,"Caged, Not Broken",Faith | Resilience,"Faith, resilience and strength through confinement",signature,True,assets/014-shaded.webp,assets/014-outline.webp
+015,Scorpio: Orion vs. The Scorpion,Zodiac,"Mythic hunter and giant scorpion with selective gold, red and orange accents",signature,True,assets/015-shaded.webp,assets/015-outline.webp
+016,Wolf in Sheep’s Clothing,Mythical Creatures,"A disguised werewolf, diamond jewelry and the message: Everybody ain’t what they seem.",signature,True,assets/016-shaded.webp,assets/016-outline.webp
+017,"Hear No Evil, See No Evil, Speak No Evil",Icons / History,"Martin Luther King Jr., Malcolm X and Barack Obama in a stacked cartoon portrait with smoke, diamond jewelry and money.",signature,True,assets/017-shaded.webp,assets/017-outline.webp
+018,Money Monopoly,Money / Hustle,"A bold cartoon tycoon with fanned cash, spade cards, dice and rolled money.",signature,True,assets/018-shaded.webp,assets/018-outline.webp
+019,Chosen1,Money / Hustle,"A confident streetwear character with iced-out jewelry, a 777 slot machine, cash bags and the Chosen1 crown.",signature,True,assets/019-shaded.webp,assets/019-outline.webp
+020,Trust None,Lettering / Symbolism,"A coiled serpent, striking reptilian eye and bold dimensional lettering.",signature,True,assets/020-shaded.webp,assets/020-outline.webp
+021,Not From Here,Space / Sci-Fi | Money / Hustle,"A cosmic streetwear alien with a UFO pendant, moon, planets, stars, clouds and cash.",signature,True,assets/021-shaded.webp,assets/021-outline.webp
+022,"No Money, No Funny",Money / Hustle | Lettering / Symbolism,"A mischievous cartoon clown with iced-out jewelry, dice, clocks, cards and torn-paper lettering.",signature,True,assets/022-shaded.webp,assets/022-outline.webp
+023,King of Cash,Money / Hustle,"A confident cartoon clown with diamond grills, a crowned money bag, fanned cash, casino chips and flowing smoke.",signature,True,assets/023-shaded.webp,assets/023-outline.webp
+DAD-01,Crown & Basketball,Dad,"Crown, basketball and rose",name,True,assets/dad-01-shaded.png,
+DAD-02,Guiding Light,Dad,Lighthouse and compass,name,True,assets/dad-02-shaded.png,
+DAD-03,Built to Provide,Dad,Work boots and dog tag,name,True,assets/dad-03-shaded.png,
+DAD-04,City Legacy,Dad,"Waterfront skyline, watch and cash",name,True,assets/dad-04-shaded.png,

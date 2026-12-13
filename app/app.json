@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "Scratch Ink",
+    "slug": "scratch-ink",
+    "owner": "scratch2x",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#050505",
+    "splash": {
+      "image": "./assets/branding/scratch-ink-logo.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.scratchink.app"
+    },
+    "android": {
+      "package": "com.scratchink.app",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-image",
+      "expo-asset",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Scratch Ink lets you attach reference photos to a tattoo request.",
+          "cameraPermission": "Scratch Ink lets you take a reference photo for a tattoo request."
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ],
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b6378a32-1ca9-413c-b892-284625b4a362"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/b6378a32-1ca9-413c-b892-284625b4a362"
+    }
+  }
+}

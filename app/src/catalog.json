@@ -1,0 +1,755 @@
+{
+  "brand": "Scratch Ink",
+  "source": "STENCIL-Portfolio-v27.html",
+  "counts": {
+    "signature_designs": 23,
+    "name_designs": 4,
+    "shaded_or_color_guides": 27,
+    "outline_stencils": 23,
+    "tattoo_images": 50,
+    "branding_images": 2
+  },
+  "branding": {
+    "logo": "branding/scratch-ink-logo.jpg",
+    "flyer": "branding/return-of-the-scratch-flyer.webp"
+  },
+  "designs": [
+    {
+      "id": "001",
+      "title": "Trap Ship",
+      "categories": [
+        "Urban / Space"
+      ],
+      "description": "Streetwear, space and ambition",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/001-shaded.png",
+      "stencil_image": "assets/001-outline.png"
+    },
+    {
+      "id": "002",
+      "title": "Moon Vault",
+      "categories": [
+        "Urban / Space"
+      ],
+      "description": "Ambition and cosmic adventure",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/002-shaded.png",
+      "stencil_image": "assets/002-outline.png"
+    },
+    {
+      "id": "003",
+      "title": "Come In Peace",
+      "categories": [
+        "Urban / Space"
+      ],
+      "description": "Streetwear with an extraterrestrial twist",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/003-shaded.webp",
+      "stencil_image": "assets/003-outline.png"
+    },
+    {
+      "id": "004",
+      "title": "Baltimore",
+      "categories": [
+        "Baltimore"
+      ],
+      "description": "City pride, jewelry and street culture",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/004-shaded.png",
+      "stencil_image": "assets/004-outline.webp"
+    },
+    {
+      "id": "005",
+      "title": "Baltimore Cherub",
+      "categories": [
+        "Baltimore",
+        "Faith"
+      ],
+      "description": "City pride and angelic symbolism",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/005-shaded.webp",
+      "stencil_image": "assets/005-outline.webp"
+    },
+    {
+      "id": "006",
+      "title": "Love & War",
+      "categories": [
+        "Love / Couples"
+      ],
+      "description": "Love, conflict and resilience",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/006-shaded.png",
+      "stencil_image": "assets/006-outline.webp"
+    },
+    {
+      "id": "007",
+      "title": "Valley of Death",
+      "categories": [
+        "Faith"
+      ],
+      "description": "Faith, courage and protection",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/007-shaded.webp",
+      "stencil_image": "assets/007-outline.png"
+    },
+    {
+      "id": "008",
+      "title": "Toxic Kiss",
+      "categories": [
+        "Women / Glamour"
+      ],
+      "description": "Glamour meets horror",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/008-shaded.webp",
+      "stencil_image": "assets/008-outline.webp"
+    },
+    {
+      "id": "009",
+      "title": "410 — Battle of Baltimore",
+      "categories": [
+        "Baltimore"
+      ],
+      "description": "Baltimore pride and a boxing showdown",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/009-shaded.webp",
+      "stencil_image": "assets/009-outline.webp"
+    },
+    {
+      "id": "010",
+      "title": "The Bible",
+      "categories": [
+        "Faith"
+      ],
+      "description": "Mercy, judgment and sacrifice",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/010-shaded.webp",
+      "stencil_image": "assets/010-outline.webp"
+    },
+    {
+      "id": "011",
+      "title": "Pretty Poison",
+      "categories": [
+        "Women / Glamour"
+      ],
+      "description": "Medusa-inspired beauty and danger",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/011-shaded.webp",
+      "stencil_image": "assets/011-outline.webp"
+    },
+    {
+      "id": "012",
+      "title": "Safari Empress",
+      "categories": [
+        "Women / Glamour"
+      ],
+      "description": "Royalty, strength and the savanna",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/012-shaded.webp",
+      "stencil_image": "assets/012-outline.webp"
+    },
+    {
+      "id": "013",
+      "title": "Different Team, Same Goal",
+      "categories": [
+        "Love / Couples"
+      ],
+      "description": "A matching couples tattoo inspired by basketball",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/013-shaded.webp",
+      "stencil_image": "assets/013-outline.webp"
+    },
+    {
+      "id": "014",
+      "title": "Caged, Not Broken",
+      "categories": [
+        "Faith",
+        "Resilience"
+      ],
+      "description": "Faith, resilience and strength through confinement",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/014-shaded.webp",
+      "stencil_image": "assets/014-outline.webp"
+    },
+    {
+      "id": "015",
+      "title": "Scorpio: Orion vs. The Scorpion",
+      "categories": [
+        "Zodiac"
+      ],
+      "description": "Mythic hunter and giant scorpion with selective gold, red and orange accents",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/015-shaded.webp",
+      "stencil_image": "assets/015-outline.webp"
+    },
+    {
+      "id": "016",
+      "title": "Wolf in Sheep’s Clothing",
+      "categories": [
+        "Mythical Creatures"
+      ],
+      "description": "A disguised werewolf, diamond jewelry and the message: Everybody ain’t what they seem.",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/016-shaded.webp",
+      "stencil_image": "assets/016-outline.webp"
+    },
+    {
+      "id": "017",
+      "title": "Hear No Evil, See No Evil, Speak No Evil",
+      "categories": [
+        "Icons / History"
+      ],
+      "description": "Martin Luther King Jr., Malcolm X and Barack Obama in a stacked cartoon portrait with smoke, diamond jewelry and money.",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/017-shaded.webp",
+      "stencil_image": "assets/017-outline.webp"
+    },
+    {
+      "id": "018",
+      "title": "Money Monopoly",
+      "categories": [
+        "Money / Hustle"
+      ],
+      "description": "A bold cartoon tycoon with fanned cash, spade cards, dice and rolled money.",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/018-shaded.webp",
+      "stencil_image": "assets/018-outline.webp"
+    },
+    {
+      "id": "019",
+      "title": "Chosen1",
+      "categories": [
+        "Money / Hustle"
+      ],
+      "description": "A confident streetwear character with iced-out jewelry, a 777 slot machine, cash bags and the Chosen1 crown.",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/019-shaded.webp",
+      "stencil_image": "assets/019-outline.webp"
+    },
+    {
+      "id": "020",
+      "title": "Trust None",
+      "categories": [
+        "Lettering / Symbolism"
+      ],
+      "description": "A coiled serpent, striking reptilian eye and bold dimensional lettering.",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/020-shaded.webp",
+      "stencil_image": "assets/020-outline.webp"
+    },
+    {
+      "id": "021",
+      "title": "Not From Here",
+      "categories": [
+        "Space / Sci-Fi",
+        "Money / Hustle"
+      ],
+      "description": "A cosmic streetwear alien with a UFO pendant, moon, planets, stars, clouds and cash.",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/021-shaded.webp",
+      "stencil_image": "assets/021-outline.webp"
+    },
+    {
+      "id": "022",
+      "title": "No Money, No Funny",
+      "categories": [
+        "Money / Hustle",
+        "Lettering / Symbolism"
+      ],
+      "description": "A mischievous cartoon clown with iced-out jewelry, dice, clocks, cards and torn-paper lettering.",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/022-shaded.webp",
+      "stencil_image": "assets/022-outline.webp"
+    },
+    {
+      "id": "023",
+      "title": "King of Cash",
+      "categories": [
+        "Money / Hustle"
+      ],
+      "description": "A confident cartoon clown with diamond grills, a crowned money bag, fanned cash, casino chips and flowing smoke.",
+      "collection": "signature",
+      "approved": true,
+      "shaded_image": "assets/023-shaded.webp",
+      "stencil_image": "assets/023-outline.webp"
+    },
+    {
+      "id": "DAD-01",
+      "title": "Crown & Basketball",
+      "categories": [
+        "Dad"
+      ],
+      "description": "Crown, basketball and rose",
+      "collection": "name",
+      "approved": true,
+      "shaded_image": "assets/dad-01-shaded.png",
+      "stencil_image": null
+    },
+    {
+      "id": "DAD-02",
+      "title": "Guiding Light",
+      "categories": [
+        "Dad"
+      ],
+      "description": "Lighthouse and compass",
+      "collection": "name",
+      "approved": true,
+      "shaded_image": "assets/dad-02-shaded.png",
+      "stencil_image": null
+    },
+    {
+      "id": "DAD-03",
+      "title": "Built to Provide",
+      "categories": [
+        "Dad"
+      ],
+      "description": "Work boots and dog tag",
+      "collection": "name",
+      "approved": true,
+      "shaded_image": "assets/dad-03-shaded.png",
+      "stencil_image": null
+    },
+    {
+      "id": "DAD-04",
+      "title": "City Legacy",
+      "categories": [
+        "Dad"
+      ],
+      "description": "Waterfront skyline, watch and cash",
+      "collection": "name",
+      "approved": true,
+      "shaded_image": "assets/dad-04-shaded.png",
+      "stencil_image": null
+    }
+  ],
+  "image_metadata": {
+    "branding/scratch-ink-logo.jpg": {
+      "width": 1254,
+      "height": 1254,
+      "format": "JPEG",
+      "bytes": 592560,
+      "sha256": "03b1c374aaa20e3094b2be5f499ea9d060712b602fd60e7a8934bd2e92c35ba1"
+    },
+    "assets/001-shaded.png": {
+      "width": 1024,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 3543307,
+      "sha256": "1fc1fea8516162e9f1983d46584b2ceff5f8c173b3100d3145412fa86e5f74c5"
+    },
+    "assets/001-outline.png": {
+      "width": 1024,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 1937703,
+      "sha256": "8858b8df4dc5537e7e03fd4321f4c67683b294a2d4728bf4b5b5ac479bdd30cd"
+    },
+    "assets/002-shaded.png": {
+      "width": 1024,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 2987934,
+      "sha256": "c0186bae484616b180711d005c0c674eb8f883a987f0846011819d3194d800d8"
+    },
+    "assets/002-outline.png": {
+      "width": 1024,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 2094927,
+      "sha256": "4c2b65efd05b6f6e577d7456a5d1dcbd0775c06fe747f036477efe989736419d"
+    },
+    "assets/003-shaded.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 429350,
+      "sha256": "1f9f0a4268afea6c895f054fe955c05bcbe339459fb696eff4594476313fea9b"
+    },
+    "assets/003-outline.png": {
+      "width": 1024,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 2045172,
+      "sha256": "9c7384cbec6c3ce2b362e5f2f5acaa9a5e8270120ba4a00ecdd3ecae189062cc"
+    },
+    "assets/004-shaded.png": {
+      "width": 887,
+      "height": 1774,
+      "format": "PNG",
+      "bytes": 3264622,
+      "sha256": "2b6d89f544c418ace49a803b55310b75b96f1ae79c649f079e3b2dd82424dd00"
+    },
+    "assets/004-outline.webp": {
+      "width": 768,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 300106,
+      "sha256": "6b44c0d88dfae801e852c4cc66f47c9c1f9a0d352690b07661ac4e261b6d67db"
+    },
+    "assets/005-shaded.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 503010,
+      "sha256": "729131988efb1e935d6c2de1b27a9e6c01280ad18680dd54c295957e1017495a"
+    },
+    "assets/005-outline.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 418924,
+      "sha256": "437c98fb03f25e256b9b57edc83676a1e69e8661a913ef9ee08f3bdfa2ab7cf8"
+    },
+    "assets/006-shaded.png": {
+      "width": 1122,
+      "height": 1402,
+      "format": "PNG",
+      "bytes": 3276586,
+      "sha256": "705393d216f0a3267aedadbf853fdfe81901594431865f9baa88bc1cc08aedb8"
+    },
+    "assets/006-outline.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 289374,
+      "sha256": "92f205bdfa8fc374cb88bf1e21fc8d220b768724ab4fd93584485d18c36c058b"
+    },
+    "assets/007-shaded.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 557848,
+      "sha256": "53fdd9dc539e45c990cb44cb02328272612b2f5ac3916f71a8783f9ff0416c0d"
+    },
+    "assets/007-outline.png": {
+      "width": 1122,
+      "height": 1402,
+      "format": "PNG",
+      "bytes": 2722890,
+      "sha256": "5234ceddec497f6bcefc4ea10acbb63a6838e349900bcd396adbb73650840802"
+    },
+    "assets/008-shaded.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 351080,
+      "sha256": "091142cd8d914e25cba3a09e02eeac394e38b4eaec3a99638188a6d462e0672f"
+    },
+    "assets/008-outline.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 297718,
+      "sha256": "9fcc1dceae77b4e5adeb650b1c0c92a8e549f9f29610761c44510c2851fc5e1e"
+    },
+    "assets/009-shaded.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 366960,
+      "sha256": "31605a5337d489a27bc2beac26d6af6fe2670cc5b5912096419dc33fc21d0fa1"
+    },
+    "assets/009-outline.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 400542,
+      "sha256": "0341a266a828093f0b9eaca4be11653f7895d0ada16d7a63507b6c3308d280d3"
+    },
+    "assets/010-shaded.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 503878,
+      "sha256": "4c4618608147b3a2d7c1fe74c4df0583f8df29232394d616fab2456769373b0b"
+    },
+    "assets/010-outline.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 434652,
+      "sha256": "b43730b885266ecca336fa31cc0e460a0ed73c07440fb16a0d950f77a07af0a3"
+    },
+    "assets/011-shaded.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 478470,
+      "sha256": "207d1184df6a80e219cf6bc303634ba55d0210bd826bea8b3400ef3c75d72aa1"
+    },
+    "assets/011-outline.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 402154,
+      "sha256": "5c9f5adfbe3dde9d0ce8cd7a028f60d2bd35f89f5011853002fa049ec230ca44"
+    },
+    "assets/012-shaded.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 559048,
+      "sha256": "258b3c38ad1dac173a2cd5ebedd18d79ae65c47f8749d4a6372fafeb7780679f"
+    },
+    "assets/012-outline.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 432668,
+      "sha256": "911726aca80cbba0b7a379c50d19d3c3c7c05ea56750d7f7fbbc7804d618d363"
+    },
+    "assets/013-shaded.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 551494,
+      "sha256": "6395c778db735259594b95314d243908cee3b7fe5b6f3e3e477048a5e0b4f347"
+    },
+    "assets/013-outline.webp": {
+      "width": 1024,
+      "height": 1535,
+      "format": "WEBP",
+      "bytes": 437930,
+      "sha256": "3a3661135ddcf7e16d5ebfc8026424c191b06f5802743d61e7a57a7fce8df453"
+    },
+    "assets/014-shaded.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 431586,
+      "sha256": "c6da4f84b95f6a4091a281686268d4e5bd4a202d5f99de15f1765c0ac9c42517"
+    },
+    "assets/014-outline.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 311928,
+      "sha256": "c0b9252cd47184c5178c56e7ac7a5acb111d260f042468b10f65fb289a495f52"
+    },
+    "assets/015-shaded.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 624158,
+      "sha256": "9afdfed19645c7b9d840979b6a04ae264cbfaf229cc88edcec7bf7a87a243ed5"
+    },
+    "assets/015-outline.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 426394,
+      "sha256": "2f12f5b13590063c1fdd1faa5ad6f372b0449149e78be33a43b1aa33bc2cbd4c"
+    },
+    "assets/016-shaded.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 493142,
+      "sha256": "ff92d3dfa0246943b1281e7e7bd5c28c5eeddc3d77cebd0fa3ad10eeccc86224"
+    },
+    "assets/016-outline.webp": {
+      "width": 1024,
+      "height": 1535,
+      "format": "WEBP",
+      "bytes": 378000,
+      "sha256": "08ef3424e3108b34ffe4312f05e25aeceb7d91252d44b5db8cd627e938c81b97"
+    },
+    "assets/017-shaded.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 490810,
+      "sha256": "309ae5b1cad7106aca49c7e4df9d870f06c70161a674a095cc0748043e869e3d"
+    },
+    "assets/017-outline.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 383384,
+      "sha256": "1faf5dccd4182a2de0d42f987c5e0c709e036220cf51b75477dba8b384e37b75"
+    },
+    "assets/018-shaded.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 271402,
+      "sha256": "c20d6072bf5fb3caa0c543fb129f0959b0bf1c7ee1a5cf3afbd0e01c2dc03347"
+    },
+    "assets/018-outline.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 297280,
+      "sha256": "beb3e165de1f2fb0e24a7f38b66ca1ff8352d0fa35a606a9ccbb86d5f606bd28"
+    },
+    "assets/019-shaded.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 424094,
+      "sha256": "f5d19f81eb2218c38099959ae7e5ec1481053b2c47ebd2ce82b16327045a7144"
+    },
+    "assets/019-outline.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 367396,
+      "sha256": "81b9a91e6152d3a71e2261b1daa9a4fcc94cb0340412ae46da28280a76120003"
+    },
+    "assets/020-shaded.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 399468,
+      "sha256": "e1b3e6e03384663a8e6d4306cc38a1bf4d3c25a340866ed190a76c17062170c1"
+    },
+    "assets/020-outline.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 303854,
+      "sha256": "b0879f71df8fd7ee940f127f8386fdbac9f48e0a32abdfc19443195c3caad9e5"
+    },
+    "assets/021-shaded.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 454044,
+      "sha256": "0bec0530f175b902b3d2fbc95b1f0df22e0e722ebb18299fa0495667ddd53121"
+    },
+    "assets/021-outline.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 403896,
+      "sha256": "d5371db6be43aa006affcc87c357f8780345c65c205e93803e4fb94d29c6768e"
+    },
+    "assets/022-shaded.webp": {
+      "width": 1086,
+      "height": 1448,
+      "format": "WEBP",
+      "bytes": 324508,
+      "sha256": "307b751a160b0c23fe274bc65f7300a0977e3edf8dd7a883540cabc2b5f13c97"
+    },
+    "assets/022-outline.webp": {
+      "width": 1087,
+      "height": 1447,
+      "format": "WEBP",
+      "bytes": 312700,
+      "sha256": "4907d896274cb6ee52924c217b0a710683d2fee4245e04cf07e2270259f1e40f"
+    },
+    "assets/023-shaded.webp": {
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 398260,
+      "sha256": "7d6b67fe2c122d83c7c75a71d1eb6630a063509e77dcb54b9f1377e6b30e442d"
+    },
+    "assets/023-outline.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 288034,
+      "sha256": "c2895633381fab4677e64c9654ada37d97f6fff6b07f341680997e9841ae223c"
+    },
+    "assets/dad-01-shaded.png": {
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 2320631,
+      "sha256": "de3ff3fa3e623fed3796885ae20de1d118a82b2644401c34427d0319d74e277f"
+    },
+    "assets/dad-02-shaded.png": {
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 2294919,
+      "sha256": "1ba3ecc959c542f40de7891039d0ba8f7a908341471b5add39e2f8f3fbffe1c2"
+    },
+    "assets/dad-03-shaded.png": {
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 2234020,
+      "sha256": "897d58484d53f24f7d003826a14e4b30457b68a0d662f8857ffe548baf28650b"
+    },
+    "assets/dad-04-shaded.png": {
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 3018611,
+      "sha256": "9f31b66c5d740fe17cc907e3b9da563e61f33d30691472c708f4186b1655624e"
+    },
+    "branding/return-of-the-scratch-flyer.webp": {
+      "width": 1122,
+      "height": 1402,
+      "format": "WEBP",
+      "bytes": 555004,
+      "sha256": "c76365cb6492632bcf6c35a395c17e16f34505b46184daea0a2521ad67676754"
+    }
+  },
+  "contact": {
+    "location": "Baltimore, MD",
+    "travel": "Travel for a fee",
+    "instagram": "@_Scratch2x",
+    "phone": "667-518-4619"
+  },
+  "flyer_prices_usd": [
+    {
+      "service": "Quarter sleeve",
+      "price": 125,
+      "starting_at": false
+    },
+    {
+      "service": "Half sleeve",
+      "price": 230,
+      "starting_at": false
+    },
+    {
+      "service": "Names (with design)",
+      "price": 70,
+      "starting_at": false
+    },
+    {
+      "service": "Thigh",
+      "price": 125,
+      "starting_at": false
+    },
+    {
+      "service": "Hand / neck",
+      "price": 100,
+      "starting_at": false
+    },
+    {
+      "service": "Face",
+      "price": 70,
+      "starting_at": false
+    },
+    {
+      "service": "Cover-up",
+      "price": 275,
+      "starting_at": true
+    }
+  ]
+}
